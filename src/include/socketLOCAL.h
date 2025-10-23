@@ -1,0 +1,3 @@
+
+void serverLOCAL();
+void closeSocketLOCAL();
